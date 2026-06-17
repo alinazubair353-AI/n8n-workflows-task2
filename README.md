@@ -2,7 +2,7 @@
 
 ## Workflow :
           Form → Google Sheets → Gmail
-          - <img width="1363" height="639" alt="image" src="https://github.com/user-attachments/assets/a8a2f80e-1840-439d-882c-0c563bfe7a16" />
+<img width="1363" height="639" alt="image" src="https://github.com/user-attachments/assets/a8a2f80e-1840-439d-882c-0c563bfe7a16" />
 
 ### Description:
 When a user submits a form:
